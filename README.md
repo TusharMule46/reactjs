@@ -1,16 +1,82 @@
-# React + Vite
+🌟 React Job Listings UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple React.js job listing interface that displays multiple job cards using reusable components and dynamic data.
+It is designed to practice React basics like components, props, mapping arrays, and UI layout.
 
-Currently, two official plugins are available:
+📌 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Dynamic job cards generated from an array of job objects
 
-## React Compiler
+Clean and modern UI layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Each card displays:
 
-## Expanding the ESLint configuration
+Company logo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Job title
+
+Posting date
+
+Job type (Full Time / Part Time)
+
+Experience level (Junior / Senior)
+
+Salary per hour
+
+Location
+
+Save & Apply buttons
+
+Fully responsive grid layout
+
+🛠️ Tech Stack
+
+React.js
+
+Vite
+
+JavaScript (ES6+)
+
+CSS (Flexbox, Grid)
+
+🚀 Getting Started
+1. Install dependencies
+npm install
+
+2. Run the development server
+npm run dev
+
+
+Your application will be available at:
+
+http://localhost:5173
+
+📂 Folder Structure
+src/
+│── components/
+│── App.jsx
+│── main.jsx
+│── index.css
+public/
+
+🎨 Preview
+
+The UI displays multiple job cards in a grid format — each with job details like salary, location, tags, and an apply button.
+
+(You can add a screenshot here later.)
+
+✨ Future Improvements
+
+Add search functionality
+
+Add filter for job type & experience
+
+Fetch real job data from an API
+
+Add dark/light theme
+
+Add animations & transitions
+
+📄 License
+
+This project is open-source and available for learning purposes.
